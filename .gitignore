@@ -1,0 +1,4 @@
+# L'IA se télécharge à part (trop lourde pour GitHub)
+ia/*.gguf
+ia/llamafile*
+cartes/*/

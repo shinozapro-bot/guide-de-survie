@@ -1,0 +1,16 @@
+CARTE HORS LIGNE
+
+Le logiciel affiche les images de carte rangees ici sous la forme :  cartes/ZOOM/X/Y.png
+(format "tuiles XYZ", le standard des cartes web).
+
+Les fabriquer gratuitement et legalement avec QGIS (logiciel libre, Windows et Mac) :
+1. Installer QGIS (qgis.org), ajouter une carte autorisee, par exemple le Plan IGN (licence ouverte Etalab)
+   ou un fond OpenStreetMap genere a partir des donnees.
+2. Boite a outils > "Generer des tuiles XYZ (Repertoire)" ; choisir la zone (ta region), zoom 5 a 15
+   (plus le zoom max est haut, plus c'est lourd), format PNG, dossier de sortie = ce dossier cartes/.
+Interdit : aspirer en masse les tuiles des serveurs d'OpenStreetMap (leur reglement l'interdit).
+
+Optionnel : creer un fichier cartes/config.js pour regler la carte, par exemple :
+  window.CARTE_CONFIG = {min: 5, max: 15, ext: 'png', centre: [48.85, 2.35], zoom: 10};
+
+Sur telephone : installer Organic Maps (gratuit) pour la navigation guidee hors ligne.

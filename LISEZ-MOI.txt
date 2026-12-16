@@ -1,0 +1,20 @@
+GUIDE DE SURVIE 2.0 - fonctionne sans Internet (Windows et Mac)
+
+OUVRIR
+- Windows : double-clic sur "Lancer-Windows.bat" (laisser la fenetre noire ouverte, la fermer pour quitter).
+- Mac : double-clic sur "Lancer-Mac.command" (premiere fois : clic droit > Ouvrir).
+- Sans lanceur : double-clic sur "index.html". Le guide, la recherche, les listes et la carte marchent ;
+  seule l'IA a besoin du lanceur.
+
+CE QU'IL Y A
+- Guide complet par categories (eau, feu, nourriture, potager, elevage, sante, energie, abri, communication,
+  alertes nucleaire/guerre/bombe, plan familial), recherche, favoris, listes a cocher, impression.
+- Assistant : sans IA, il retrouve les bons passages du guide. Avec l'IA locale gratuite (dossier ia/), il redige
+  une reponse. Rien ne sort de l'ordinateur.
+- Carte hors ligne (dossier cartes/) avec tes reperes (points d'eau, rendez-vous, abris).
+
+LICENCE : contenu CC BY-NC-ND 4.0 (pas de vente), code MIT. Voir LICENSE.
+
+IMPORTANT
+Ce guide ne remplace ni les consignes officielles (radio, FR-Alert, prefecture) ni un medecin. Urgence : 112.
+Imprime les fiches importantes : sans courant, l'ecran ne sert plus a rien.

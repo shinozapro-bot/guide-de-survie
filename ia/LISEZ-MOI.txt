@@ -1,0 +1,21 @@
+IA LOCALE GRATUITE (optionnelle) - aucune connexion, aucun abonnement
+
+Option A (recommandee, marche sur Windows et Mac) : llamafile
+1. Telecharger "llamafile" (projet Mozilla, licence Apache 2.0) : github.com/Mozilla-Ocho/llamafile/releases
+   - Windows : renommer le fichier en  llamafile.exe  et le mettre dans ce dossier ia/
+   - Mac : le mettre ici sous le nom  llamafile
+2. Telecharger UN modele au format .gguf et le mettre dans ce dossier ia/ :
+   - PC modeste (8 Go de RAM) : Qwen2.5-1.5B-Instruct, fichier Q4_K_M (~1 Go)
+   - PC correct (16 Go de RAM et plus) : Qwen2.5-7B-Instruct ou Mistral-7B-Instruct-v0.3, fichier Q4_K_M (~4,5 Go)
+   Pour un usage commercial, verifier la licence sur la page Hugging Face du modele
+   (ces modeles sont publies sous licence Apache 2.0, attention : Qwen2.5-3B ne l'est pas).
+   Le lanceur utilise le processeur (option --gpu disable) : plus lent mais marche sur tous les PC.
+   Au premier lancement, le modele met 1 a 2 minutes a se charger ("IA en cours de chargement").
+   PC avec bonne carte graphique : retirer  '--gpu', 'disable',  dans serveur.ps1 (non teste).
+3. Lancer le guide avec Lancer-Windows.bat ou Lancer-Mac.command : l'IA demarre toute seule
+   (l'assistant affiche "IA locale active").
+
+Option B (si Ollama est deja installe) : ollama pull qwen2.5:7b  puis lancer le guide avec le lanceur.
+L'assistant detecte Ollama tout seul et propose de choisir le modele.
+
+L'IA peut se tromper : elle s'appuie sur les fiches du guide et cite la fiche a verifier.
