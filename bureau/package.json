@@ -1,0 +1,41 @@
+{
+  "name": "guide-de-survie-gratuit",
+  "productName": "Guide de Survie Gratuit",
+  "version": "2.0.0",
+  "description": "Guide de survie hors ligne avec assistant IA local",
+  "main": "main.js",
+  "author": "SHINOZA",
+  "license": "MIT",
+  "build": {
+    "appId": "fr.shinoza.guidedesurvie.gratuit",
+    "productName": "Guide de Survie Gratuit",
+    "files": [
+      "main.js",
+      "preload.js",
+      "app/**/*"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "icon": "app/icone-512.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "shortcutName": "Guide de Survie",
+      "artifactName": "GuideDeSurvie-Gratuit-Setup-${version}.exe"
+    },
+    "portable": {
+      "artifactName": "GuideDeSurvie-Gratuit-${version}-portable.exe"
+    },
+    "mac": {
+      "icon": "app/icone-512.png",
+      "category": "public.app-category.reference"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.0",
+    "electron-builder": "^26.18.0"
+  }
+}

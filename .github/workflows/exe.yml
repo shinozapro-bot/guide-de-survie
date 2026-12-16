@@ -1,0 +1,37 @@
+# Construit les .exe Windows (installeur + portable) et les publie dans une Release.
+# Lancement : pousser un tag (ex. git tag v2.0.1 && git push --tags) ou bouton "Run workflow" dans l'onglet Actions.
+name: exe-windows
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Tag de la Release (ex. v2.0.0)'
+        required: true
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Préparer l'appli
+        shell: bash
+        run: |
+          mkdir -p bureau/app
+          cp index.html icone-192.png icone-512.png manifest.webmanifest bureau/app/
+          cp bureau/maj.json bureau/app/
+      - name: Construire
+        working-directory: bureau
+        run: |
+          npm install
+          npx electron-builder --win nsis portable --publish never
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.event.inputs.tag || github.ref_name }}
+          name: GUIDE DE SURVIE ${{ github.event.inputs.tag || github.ref_name }} (gratuit)
+          files: bureau/dist/*.exe

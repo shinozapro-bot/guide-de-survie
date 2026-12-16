@@ -2,3 +2,6 @@
 ia/*.gguf
 ia/llamafile*
 cartes/*/
+bureau/node_modules/
+bureau/dist/
+bureau/app/
