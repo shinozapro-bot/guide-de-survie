@@ -16,13 +16,15 @@ Sur PC (Windows, Mac) et sur téléphone. Une fois téléchargé, **plus besoin 
 - **Carte hors ligne** avec tes repères (points d'eau, rendez-vous, abris).
 
 ## 📥 Installer
-**Sur PC**
-1. Bouton vert **Code → Download ZIP** (ou l'onglet **Releases** s'il y a un installeur), puis décompresser.
-2. Windows : double-clic sur `Lancer-Windows.bat` — Mac : `Lancer-Mac.command` (première fois : clic droit → Ouvrir).
-   Sans lanceur, ouvrir simplement `index.html` : tout marche sauf l'IA.
+**Windows (le plus simple)**
+Télécharge **[la dernière version](https://github.com/shinozapro-bot/guide-de-survie/releases/latest)** : `Setup` (installeur) ou `portable` (sans installation, marche aussi sur clé USB). Windows peut afficher « éditeur inconnu » : clique **Informations complémentaires → Exécuter quand même**.
+Le logiciel se met à jour tout seul quand il a Internet ; hors ligne, il garde la dernière version.
+
+**Mac ou sans installer**
+Bouton vert **Code → Download ZIP**, décompresser, puis `Lancer-Mac.command` (première fois : clic droit → Ouvrir) ou `Lancer-Windows.bat`. Sans lanceur, ouvrir simplement `index.html` : tout marche sauf l'IA.
 
 **Sur téléphone**
-Ouvrir la page du guide dans le navigateur, puis **« Ajouter à l'écran d'accueil »** (Android : menu ⋮ — iPhone : bouton Partager). L'appli marche ensuite sans Internet.
+Ouvre **[shinozapro-bot.github.io/guide-de-survie](https://shinozapro-bot.github.io/guide-de-survie/)**, puis **« Ajouter à l'écran d'accueil »** (Android : menu ⋮ — iPhone : bouton Partager). L'appli marche ensuite sans Internet.
 
 <img src="docs/capture-mobile.png" alt="Le guide sur téléphone" width="260">
 
